@@ -25,7 +25,7 @@ setup(
     version=get_version('iracema/__init__.py'),
     author='Tairone Magalhães',
     author_email='taironemagalhaes@gmail.com',
-    description='Audio Content Analysis for Research on Musical Expressiveness and Individuality',
+    description='[NO LONGER MAINTAINED] Audio Content Analysis for Research on Musical Expressiveness and Individuality',
     long_description=long_description,
     long_description_content_type='text/x-rst',
     install_requires=[
@@ -40,7 +40,7 @@ setup(
         'w3lib==1.22.0',
         'tensorflow==2.3.2'],
     classifiers=[
-        'Development Status :: 3 - Alpha',
+        'Development Status :: 7 - Inactive',
         'Intended Audience :: Developers',
         'Intended Audience :: Science/Research',
         'Programming Language :: Python :: 3',
