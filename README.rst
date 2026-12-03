@@ -8,6 +8,14 @@
 
 .. |Tests| image:: https://github.com/cegeme/iracema/workflows/Tests/badge.svg
 
+.. warning::
+
+   **This project is no longer maintained.** The repository has been archived
+   and will not receive further updates, bug fixes or security patches. Its
+   dependencies are pinned to old versions (e.g. TensorFlow 2.3, librosa 0.8)
+   and may not work with current Python releases. You are welcome to fork it,
+   but use it at your own risk.
+
 
 ############
 Introduction
@@ -15,11 +23,11 @@ Introduction
 
 Iracema is a Python package aimed at the empirical research on music
 performance, with focus on the analysis of expressiveness and individuality
-from audio recordings. It is developed and maintaned by researchers at
-CEGeME_, and contains computational models of music information extraction
-that were developed for supporting research projects in music performance. It
-was strongly inspired by Expan, a Matlab tool that had been previously
-developed at CEGeME.
+from audio recordings. It was developed by researchers at CEGeME_, and
+contains computational models of music information extraction that were
+developed for supporting research projects in music performance. It was
+strongly inspired by Expan, a Matlab tool that had been previously developed
+at CEGeME.
 
 .. _CEGeME: http://musica.ufmg.br/cegeme
 
