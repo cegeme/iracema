@@ -8,13 +8,15 @@
 
 .. |Tests| image:: https://github.com/cegeme/iracema/workflows/Tests/badge.svg
 
-.. warning::
+#######
+WARNING
+#######
 
-   **This project is no longer maintained.** The repository has been archived
-   and will not receive further updates, bug fixes or security patches. Its
-   dependencies are pinned to old versions (e.g. TensorFlow 2.3, librosa 0.8)
-   and may not work with current Python releases. You are welcome to fork it,
-   but use it at your own risk.
+**This project is no longer maintained.** The repository has been archived
+and will not receive further updates, bug fixes or security patches. Its
+dependencies are pinned to old versions (e.g. TensorFlow 2.3, librosa 0.8)
+and may not work with current Python releases. You are welcome to fork it,
+but use it at your own risk.
 
 
 ############
@@ -44,7 +46,7 @@ by running the following command:
 
 .. code-block:: bash
 
-   pip3 install iracema
+   pip3 install git+https://github.com/cegeme/iracema.git
 
 
 If you're a Linux user, you will need to manually install an audio I/O library 
